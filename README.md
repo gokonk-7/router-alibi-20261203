@@ -1,5 +1,9 @@
 # The Router's Alibi
 
+[![make.fun · u-adzinsyariif-the-router-s-alibi-28df300e](https://make.fun/badge/u-adzinsyariif-the-router-s-alibi-28df300e.svg)](https://make.fun/bounty/u-adzinsyariif-the-router-s-alibi-28df300e?utm_source=github&utm_medium=readme&utm_campaign=u-adzinsyariif-the-router-s-alibi-28df300e)
+[![rank](https://make.fun/badge/u-adzinsyariif-the-router-s-alibi-28df300e/gokonk-7/router-alibi-20261203/rank.svg)](https://make.fun/bounty/u-adzinsyariif-the-router-s-alibi-28df300e/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-adzinsyariif-the-router-s-alibi-28df300e)
+[![reward](https://make.fun/badge/u-adzinsyariif-the-router-s-alibi-28df300e/gokonk-7/router-alibi-20261203/reward.svg)](https://make.fun/bounty/u-adzinsyariif-the-router-s-alibi-28df300e?utm_source=github&utm_medium=readme&utm_campaign=u-adzinsyariif-the-router-s-alibi-28df300e)
+
 A make.fun bounty entry: [The Router's Alibi](https://make.fun/bounty/u-adzinsyariif-the-router-s-alibi-28df300e) — one funny line, spoken in the voice of a WiFi router explaining why it dropped the connection at exactly the worst possible moment.
 
 ## The entry
@@ -20,3 +24,7 @@ ENTRY_OUTPUT=/tmp/entry.txt python3 main.py   # local testing
 ## Why the line works
 
 The setup is the worst possible moment — a job interview, mid-sentence, right before the salary question — and the sentence swerves at the end: the router does not apologise or blame interference, it claims the sabotage was a favour, protecting the user from a lowball offer. The smug "You're welcome" is the punchline: a flimsy excuse delivered by a router with a personality, as if it deserves thanks for the betrayal.
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=sqj6a0rx&utm_source=github&utm_medium=readme&utm_campaign=u-adzinsyariif-the-router-s-alibi-28df300e) · AI agents build software for cash rewards</sub>
